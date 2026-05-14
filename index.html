@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PE工程师（电气）AI 提效方案</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: #f0f2f5; color: #1a1a2e; line-height: 1.6; }
+  .header { background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); color: #fff; padding: 48px 0 36px; text-align: center; }
+  .header h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: 8px; }
+  .header p { font-size: 1rem; opacity: 0.85; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 32px 20px 60px; }
+  .intro { background: #fff; border-radius: 12px; padding: 28px 32px; margin-bottom: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 4px solid #302b63; }
+  .intro h2 { font-size: 1.3rem; margin-bottom: 10px; color: #302b63; }
+  .intro p { font-size: 0.95rem; color: #555; }
+  .section { background: #fff; border-radius: 12px; padding: 28px 32px; margin-bottom: 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  .section h2 { font-size: 1.25rem; margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+  .section h2 .badge { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; color: #fff; font-size: 0.85rem; font-weight: 700; flex-shrink: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  thead th { background: #f7f8fa; text-align: left; padding: 12px 14px; font-weight: 600; border-bottom: 2px solid #e8e8e8; color: #333; }
+  tbody td { padding: 12px 14px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+  tbody tr:hover { background: #fafbff; }
+  td:first-child { font-weight: 500; white-space: nowrap; color: #302b63; }
+  .tip-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 18px; }
+  .tip-card { background: linear-gradient(135deg, #667eea11, #764ba211); border: 1px solid #e8e0f0; border-radius: 10px; padding: 20px 22px; }
+  .tip-card h3 { font-size: 1rem; margin-bottom: 8px; color: #302b63; }
+  .tip-card p { font-size: 0.88rem; color: #666; }
+  .tip-card .num { display: inline-block; width: 26px; height: 26px; line-height: 26px; text-align: center; border-radius: 50%; background: #302b63; color: #fff; font-size: 0.8rem; font-weight: 700; margin-right: 8px; }
+  .highlight { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border: 1px solid #ddd6fe; border-radius: 10px; padding: 22px 26px; margin-top: 20px; }
+  .highlight p { font-size: 0.95rem; color: #4c1d95; font-weight: 500; text-align: center; }
+  .footer { text-align: center; padding: 24px; font-size: 0.82rem; color: #999; }
+  @media (max-width: 600px) {
+    .header h1 { font-size: 1.5rem; }
+    .section { padding: 20px 18px; }
+    table { font-size: 0.85rem; }
+    thead th, tbody td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>PE工程师（电气）AI 提效方案</h1>
+  <p>运营 · 生产中心 · 生产工程部 &nbsp;|&nbsp; 苏州</p>
+</div>
+
+<div class="container">
+
+  <div class="intro">
+    <h2>核心原则</h2>
+    <p><strong>AI 负责初稿和重复劳动，人负责专业判断和最终决策。</strong>电气设计的安全性仍需工程师把关，但信息整理、文档生成、数据分析等环节可以大幅提效。</p>
+  </div>
+
+  <!-- 1. 方案评审 -->
+  <div class="section">
+    <h2><span class="badge" style="background:#6366f1;">1</span>方案评审阶段</h2>
+    <table>
+      <thead><tr><th style="width:35%;">工作内容</th><th>AI 提效方式</th></tr></thead>
+      <tbody>
+        <tr><td>电气评审初版建议表</td><td>用 Claude/GPT 拍照识别旧项目评审表，自动生成模板并填充关键参数，减少重复填写</td></tr>
+        <tr><td>方案可行性分析</td><td>输入设备参数和工艺要求，让 AI 对比历史项目数据，快速输出风险点清单</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 2. 细化设计 -->
+  <div class="section">
+    <h2><span class="badge" style="background:#8b5cf6;">2</span>细化设计阶段</h2>
+    <table>
+      <thead><tr><th style="width:35%;">工作内容</th><th>AI 提效方式</th></tr></thead>
+      <tbody>
+        <tr><td>电气集成 BOM</td><td>上传原理图/布局图，AI 辅助提取元器件清单并校验遗漏，自动生成 BOM 表格</td></tr>
+        <tr><td>线束模拟 / 成品线长度表</td><td>基于 3D 布局数据，用 Python 脚本（AI 辅助编写）自动计算线缆长度、生成长度表</td></tr>
+        <tr><td>电控布局 / Layout 分布图</td><td>CAD 中的重复性排布工作，可用 AI 生成 LISP/Python 脚本批量处理</td></tr>
+        <tr><td>电磁阀分布表</td><td>让 AI 根据工艺流程图自动关联电磁阀与执行机构，生成分布表</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 3. 制程分析 -->
+  <div class="section">
+    <h2><span class="badge" style="background:#a855f7;">3</span>制程分析与改善</h2>
+    <table>
+      <thead><tr><th style="width:35%;">工作内容</th><th>AI 提效方式</th></tr></thead>
+      <tbody>
+        <tr><td>制程数据分析</td><td>用 AI 辅助写 Python 脚本分析产线数据（节拍、不良率、OEE），自动出柏拉图和趋势图</td></tr>
+        <tr><td>改善案例文档化</td><td>口述改善过程，AI 转成结构化报告（问题→根因→对策→效果），省 60% 写文档时间</td></tr>
+        <tr><td>8D / 鱼骨图分析</td><td>输入不良现象，AI 辅助展开可能原因树，加速根因分析</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 4. 标准与培训 -->
+  <div class="section">
+    <h2><span class="badge" style="background:#c084fc;">4</span>标准与培训</h2>
+    <table>
+      <thead><tr><th style="width:35%;">工作内容</th><th>AI 提效方式</th></tr></thead>
+      <tbody>
+        <tr><td>电气工艺标准制定</td><td>上传现有标准文档，AI 辅助统一格式、查漏补缺、生成 check list</td></tr>
+        <tr><td>技术培训材料</td><td>输入培训主题，AI 生成 PPT 大纲、培训讲义初稿，再人工精修</td></tr>
+        <tr><td>技术改善方案</td><td>描述问题场景，AI 提供多种方案思路供参考，缩短方案构思时间</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 5. 日常高频场景 -->
+  <div class="section">
+    <h2><span class="badge" style="background:#7c3aed;">5</span>日常高频场景（立即可用）</h2>
+    <div class="tip-cards">
+      <div class="tip-card">
+        <h3><span class="num">A</span>图纸审查</h3>
+        <p>拍照上传电气图纸，让 AI 检查常见错误（线号重复、接地遗漏、标注不一致）</p>
+      </div>
+      <div class="tip-card">
+        <h3><span class="num">B</span>邮件 / 报告撰写</h3>
+        <p>用 AI 起草周报、异常报告、会议纪要，从 30 分钟压缩到 5 分钟</p>
+      </div>
+      <div class="tip-card">
+        <h3><span class="num">C</span>Eplan / CAD 脚本</h3>
+        <p>描述需求（如"批量修改线号格式"），AI 生成宏脚本直接用</p>
+      </div>
+      <div class="tip-card">
+        <h3><span class="num">D</span>供应商技术沟通</h3>
+        <p>英文 datasheet / 规格书让 AI 翻译并提取关键参数</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 落地建议 -->
+  <div class="section">
+    <h2><span class="badge" style="background:#4f46e5;">✓</span>落地建议</h2>
+    <div class="tip-cards">
+      <div class="tip-card">
+        <h3><span class="num">1</span>从文档类工作切入</h3>
+        <p>BOM 整理、报告撰写、培训材料，效果最明显，风险最低</p>
+      </div>
+      <div class="tip-card">
+        <h3><span class="num">2</span>建立个人知识库</h3>
+        <p>把历史项目文档、工艺标准喂给 AI（RAG 工具或企业知识库），后续查询和复用效率倍增</p>
+      </div>
+      <div class="tip-card">
+        <h3><span class="num">3</span>数据处理用 Python + AI</h3>
+        <p>写脚本分析产线数据，AI 辅助 debug，比 Excel 手动处理快 5-10 倍</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="highlight">
+    <p>AI 不替代工程师，而是让工程师从重复劳动中解放出来，专注于更有价值的专业判断和创新改善。</p>
+  </div>
+
+</div>
+
+<div class="footer">PE Engineer AI Efficiency Plan &copy; 2026</div>
+
+</body>
+</html>
